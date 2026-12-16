@@ -13,7 +13,6 @@ import {
   Mail,
   MapPin,
   Moon,
-  Phone,
   Printer,
   Sparkles,
   Sun,
